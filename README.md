@@ -2,7 +2,7 @@
 
 A simple Python tool for converting dependencies specified in a `pyproject.toml` into a Conda `environment.yml` file.
 
-Its main purpose is to be used as automated pre-commit hook to automatically align dependency specifications.
+Its main purpose is to be used as automated [pre-commit hook](#pre-commit-hook) to automatically align dependency specifications.
 
 ## Installation
 
