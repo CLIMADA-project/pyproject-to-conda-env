@@ -1,11 +1,13 @@
 [project]
 name = "pyproject-to-conda-env"
-version = "0.1.0"
+version = "1.2.0"
 description = "Compile a conda environment file from a pyproject.toml"
 readme = "README.md"
 authors = [
     { name = "Lukas Riedel", email = "34276446+peanutfun@users.noreply.github.com" }
 ]
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.12"
 dependencies = [
     "packaging>=26.2",

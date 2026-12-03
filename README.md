@@ -2,13 +2,13 @@
 
 A simple Python tool for converting dependencies specified in a `pyproject.toml` into a Conda `environment.yml` file.
 
-Its main purpose is to be used as automated pre-commit hook to automatically align dependency specifications.
+Its main purpose is to be used as automated [pre-commit hook](#pre-commit-hook) to automatically align dependency specifications.
 
 ## Installation
 
 Just use `pip` to install the package into your current Python environment:
 ```
-pip install pyproject-to-conda-env@git+https://github.com/peanutfun/pyproject-to-conda-env
+pip install pyproject-to-conda-env@git+https://github.com/CLIMADA-project/pyproject-to-conda-env
 ```
 
 ## Usage
@@ -107,8 +107,8 @@ When using [pre-commit](https://pre-commit.com/), you can write a `.pre-commit-c
 
 ```yaml
 repos:
-  - repo: https://github.com/peanutfun/pyproject-to-conda-env
-    rev: 1.0
+  - repo: https://github.com/CLIMADA-project/pyproject-to-conda-env
+    rev: 1.1
     hooks:
       - id: pyproject_to_conda_env
         files: ^(pyproject\.toml|transform\.yml|environment\.yml)$

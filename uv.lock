@@ -118,7 +118,7 @@ wheels = [
 
 [[package]]
 name = "pyproject-to-conda-env"
-version = "0.1.0"
+version = "1.2"
 source = { editable = "." }
 dependencies = [
     { name = "packaging" },
